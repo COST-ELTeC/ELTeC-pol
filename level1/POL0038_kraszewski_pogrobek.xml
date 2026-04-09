@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Pogrobek : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/4965235">Kraszewski, Józef Ignacy (1812-1887)</author>
+<title ref="wikidata:Q11821074">Pogrobek : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/4965235 wikidata:Q254524">Kraszewski, Józef Ignacy (1812-1887)</author>
 </titleStmt>
 <extent>
 <measure unit="words">70511</measure>

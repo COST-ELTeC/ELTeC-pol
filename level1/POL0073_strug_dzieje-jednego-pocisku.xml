@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Dzieje jednego pocisku : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/64041122">Strug, Andrzej (1871-1937)</author>
+<title ref="wikidata:Q9248397">Dzieje jednego pocisku : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/64041122 wikidata:Q4759711">Strug, Andrzej (1871-1937)</author>
 </titleStmt>
 <extent>
 <measure unit="words">64359</measure>

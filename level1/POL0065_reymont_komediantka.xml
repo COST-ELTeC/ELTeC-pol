@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Komediantka : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/4935777">Reymont, Władysław Stanisław (1867-1925)</author>
+<title ref="wikidata:Q11741522">Komediantka : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/4935777 wikidata:Q121180">Reymont, Władysław Stanisław (1867-1925)</author>
 </titleStmt>
 <extent>
 <measure unit="words">83455</measure>

@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Pokolenie Marka Świdy : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/64041122">Strug, Andrzej (1871-1937)</author>
+<title ref="wikidata:Q108867208">Pokolenie Marka Świdy : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/64041122 wikidata:Q4759711">Strug, Andrzej (1871-1937)</author>
 </titleStmt>
 <extent>
 <measure unit="words">89503</measure>

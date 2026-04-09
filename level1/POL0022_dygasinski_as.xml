@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>As : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/8187131">Dygasiński, Adolf (1839-1902)</author>
+<title ref="wikidata:Q19125745">As : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/8187131 wikidata:Q2376615">Dygasiński, Adolf (1839-1902)</author>
 </titleStmt>
 <extent>
 <measure unit="words">40650</measure>

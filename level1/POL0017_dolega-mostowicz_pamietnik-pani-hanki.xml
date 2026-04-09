@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Pamiętnik pani Hanki : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/17325963">Dołęga, Tadeusz-Mostowicz (1898-1939)</author>
+<title ref="wikidata:Q11802484">Pamiętnik pani Hanki : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/17325963 wikidata:Q973270">Dołęga, Tadeusz-Mostowicz (1898-1939)</author>
 </titleStmt>
 <extent>
 <measure unit="words">98286</measure>

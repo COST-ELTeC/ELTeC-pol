@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Wilk, psy i ludzie : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/8187131">Dygasiński, Adolf (1839-1902)</author>
+<title ref="wikidata:Q9374571">Wilk, psy i ludzie : ELTeC edition</title>
+<author ref="http://viaf.org/viaf/8187131 wikidata:Q2376615">Dygasiński, Adolf (1839-1902)</author>
 </titleStmt>
 <extent>
 <measure unit="words">15086</measure>
