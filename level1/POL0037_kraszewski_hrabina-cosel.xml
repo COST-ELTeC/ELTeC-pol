@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Hrabina Cosel : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/4965235">Kraszewski, Józef Ignacy (1812-1887)</author>
+<title ref="wikidata:Q1431189">Hrabina Cosel : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/4965235 wikidata:Q254524">Kraszewski, Józef Ignacy (1812-1887)</author>
 </titleStmt>
 <extent>
 <measure unit="words">54208</measure>

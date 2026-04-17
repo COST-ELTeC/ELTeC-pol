@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Zwycięzca : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/20269297">Żuławski, Jerzy (1874-1915)</author>
+<title ref="wikidata:Q9392684">Zwycięzca : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/20269297 wikidata:Q1373117">Żuławski, Jerzy (1874-1915)</author>
 </titleStmt>
 <extent>
 <measure unit="words">84111</measure>

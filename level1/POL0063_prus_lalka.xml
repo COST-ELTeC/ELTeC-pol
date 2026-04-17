@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Lalka : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/64016160">Prus, Bolesław (1847-1912)</author>
+<title ref="wikidata:Q7476662">Lalka : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/64016160 wikidata:Q144439">Prus, Bolesław (1847-1912)</author>
 </titleStmt>
 <extent>
 <measure unit="words">263173</measure>

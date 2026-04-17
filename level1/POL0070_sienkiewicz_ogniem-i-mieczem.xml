@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Ogniem i mieczem : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/24608122">Sienkiewicz, Henryk (1846-1916)</author>
+<title ref="wikidata:Q927292">Ogniem i mieczem : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/24608122 wikidata:Q41502">Sienkiewicz, Henryk (1846-1916)</author>
 </titleStmt>
 <extent>
 <measure unit="words">281837</measure>

@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Panienka z okienka : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/120728150">Łuszczewska, Jadwiga (1834-1908)</author>
+<title ref="wikidata:Q11802644">Panienka z okienka : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/120728150 wikidata:Q274324">Łuszczewska, Jadwiga (1834-1908)</author>
 </titleStmt>
 <extent>
 <measure unit="words">88493</measure>

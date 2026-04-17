@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Jedyne wyjście : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/88039095">Witkiewicz, Stanisław Ignacy (1885-1939)</author>
+<title ref="wikidata:Q18425755">Jedyne wyjście : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/88039095 wikidata:Q381238">Witkiewicz, Stanisław Ignacy (1885-1939)</author>
 </titleStmt>
 <extent>
 <measure unit="words">34812</measure>

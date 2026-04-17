@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Przedwiośnie : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/189239633">Żeromski, Stefan (1864-1925)</author>
+<title ref="wikidata:Q7766066">Przedwiośnie : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/189239633 wikidata:Q366040">Żeromski, Stefan (1864-1925)</author>
 </titleStmt>
 <extent>
 <measure unit="words">87994</measure>

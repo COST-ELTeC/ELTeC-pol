@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Poganka : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/19701612">Żmichowska, Narcyza (1819-1876)</author>
+<title ref="wikidata:Q108877461">Poganka : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/19701612 wikidata:Q445845">Żmichowska, Narcyza (1819-1876)</author>
 </titleStmt>
 <extent>
 <measure unit="words">37362</measure>

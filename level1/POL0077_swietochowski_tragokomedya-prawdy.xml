@@ -7,8 +7,8 @@
 <teiHeader>
 <fileDesc>
 <titleStmt>
-<title>Tragikomedya prawdy : ELTeC edition</title>
-<author ref="http://viaf.org/viaf/22939255">Świętochowski, Aleksander (1849-1938)</author>
+<title ref="wikidata:Q19170159">Tragikomedya prawdy : ELTeC edition</title>
+<author ref="https://viaf.org/viaf/22939255 wikidata:Q723324">Świętochowski, Aleksander (1849-1938)</author>
 </titleStmt>
 <extent>
 <measure unit="words">22604</measure>
